@@ -46,7 +46,7 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=akshaytg03&hide_border=true&theme=github-dark-blue" />
-    <img src="https://streak-stats.demolab.com/?user=akshaytg03&hide_border=true" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=akshaytg03&hide_border=true&theme=github-dark-blue&v=2" />
+    <img src="https://streak-stats.demolab.com/?user=akshaytg03&hide_border=true&v=2" alt="GitHub streak" />
   </picture>
 </p>
