@@ -1,25 +1,52 @@
-<h1 align="center">Hi, I'm Akshay</h1>
-<h3 align="center">A computer science enthusiast from India</h3>
+<h1 align="center">Hi, I'm Akshay 👋</h1>
+<h3 align="center">Computer science enthusiast from India 🇮🇳, now studying in Adelaide 🇦🇺</h3>
 
-- I’m currently a first-year student in **University of Adelaide** pursuing a Masters degree in Computing and Innovation
-
-- I did my Bachelor of Technology in Electrical and Electronics Engineering from Amrita Vishwa Vidyapeetham
-
-- I’m looking to collaborate on **Python and Unity 5 projects**
-
-- How to reach me **akshaytg2003@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akshaytg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akshaytg" height="30" width="40" /></a>
-<a href="https://instagram.com/akshay__tg2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="akshay__tg" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/akshaytg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="akshaytg" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/akshaytg2003" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="akshaytg2003" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/akshaytg"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/c/akshaytg"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://instagram.com/akshay__tg2"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.hackerrank.com/akshaytg2003"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+  <a href="mailto:akshaytg2003@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=akshaytg03&style=flat-square&color=blue" alt="Profile views" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akshaytg03&show_icons=true&locale=en" alt="akshaytg03" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akshaytg03&" alt="akshaytg03" /></p>
+## 🧑‍💻 About me
+
+- 🎓 Studying a **Master of Computing and Innovation** at the **University of Adelaide**
+- ⚡ **B.Tech in Electrical and Electronics Engineering** from Amrita Vishwa Vidyapeetham
+- 🎮 I build games and tools with **Unity** and **C#**, and write a lot of **Python**
+- 🤝 Open to collaborating on **Python** and **Unity** projects
+- 📫 Reach me at **akshaytg2003@gmail.com**
+
+## 🛠️ Languages and tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,cs,unity,git,github,vscode&perline=8" alt="Python, C#, Unity, Git, GitHub, VS Code" />
+  </a>
+</p>
+
+## 📊 GitHub stats
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkshayTG03/akshaytg03/main/profile-summary-card-output/github_dark/3-stats.svg" />
+    <img src="https://raw.githubusercontent.com/AkshayTG03/akshaytg03/main/profile-summary-card-output/github/3-stats.svg" alt="Akshay's GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkshayTG03/akshaytg03/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <img src="https://raw.githubusercontent.com/AkshayTG03/akshaytg03/main/profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language" />
+  </picture>
+</p>
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=akshaytg03&hide_border=true&theme=github-dark-blue" />
+    <img src="https://streak-stats.demolab.com/?user=akshaytg03&hide_border=true" alt="GitHub streak" />
+  </picture>
+</p>
